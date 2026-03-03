@@ -1,0 +1,32 @@
+# Core Data Processing
+pandas==2.1.4
+numpy==1.24.3
+
+# NLP & Machine Learning
+transformers==4.35.2
+torch==2.1.0
+datasets==2.14.6
+
+# LLM API
+anthropic==0.25.8
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Web Scraping
+selenium==4.15.2
+webdriver-manager==4.0.1
+
+# Progress Bars
+tqdm==4.66.1
+
+# File Handling
+openpyxl==3.1.2
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Optional: Jupyter Notebooks
+# jupyter==1.0.0
+# ipykernel==6.27.1

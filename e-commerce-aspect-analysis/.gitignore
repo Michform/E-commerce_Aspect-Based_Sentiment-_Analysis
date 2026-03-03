@@ -1,0 +1,89 @@
+# Project-Specific
+# ===================
+
+# Data files (too large for GitHub)
+Data/outputs
+*.csv
+!Data/outputs/.gitkeep
+
+# Model files (too large)
+Models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+!Models/.gitkeep
+
+# Outputs (generated files)
+outputs/visualizations/*.png
+outputs/reports/*.md
+
+# API Keys & Secrets
+.env
+*_api_key.txt
+secrets.json
+
+# Python
+# ===================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE
+# ===================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS
+# ===================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+# ===================
+*.log
+logs/
+*.out
+
+# Progress/Cache
+# ===================
+*_progress.json
+.cache/
